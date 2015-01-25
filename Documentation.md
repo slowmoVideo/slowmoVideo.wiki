@@ -58,7 +58,4 @@ Since rendering is a time-consuming process, you might want to render with the s
 
 
 ### Flow editing 
-Some rendering artifacts can be removed by editing the optical flow.
-
-<nowiki><iframe width="560" height="315" src="http://www.youtube.com/embed/aLtIvEiDD2k" frameborder="0" allowfullscreen></iframe></nowiki>
-
+Some rendering artifacts can be removed by editing the optical flow. See [this YouTube video](http://www.youtube.com/embed/aLtIvEiDD2k) for a short introduction.
