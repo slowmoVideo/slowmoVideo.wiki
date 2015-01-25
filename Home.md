@@ -25,4 +25,4 @@ These parts are used by slowmoVideo:
 Thesis
 ------
 
-slowmoVideo was originally written by [Granjow](https://github.com/Granjow) as bachelor thesis at [ETH Zürich](http://www.ethz.ch/). The thesis can be read [here](http://slowmovideo.granjow.net/resources/slowmoVideo.pdf) (PDF, 2 MB). 
+slowmoVideo was originally written by [Granjow](https://github.com/Granjow) as bachelor thesis at [ETH Zürich](http://www.ethz.ch/). The thesis can be read [here](https://github.com/slowmoVideo/slowmoVideoWeb/raw/301ac34d77c8c90ec466d5bdec996caf370f5aca/resources/slowmoVideo.pdf) (PDF, 2 MB). 
