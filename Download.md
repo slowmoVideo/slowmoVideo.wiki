@@ -57,6 +57,9 @@ For Ubuntu 14.04 follow these build instructions:
     make
     sudo make install
 
+For Ubuntu 15.10 do the same as above (for Ubuntu 14) but first install the additional QT5:
+
+`apt-get install qtscript5-dev qt5-default`
 
 ####  Fedora 
 For ffmpeg you may need to add the rpmfusion repository first, as explained [here](http://rpmfusion.org/Configuration/).
