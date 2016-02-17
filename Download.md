@@ -3,13 +3,7 @@
 **On Linux,** if slowmoVideo crashes in a file dialog with an error message like `QSpiAccessible::accessibleEvent not handled`, removing `qt-at-spi` should fix the problem.
 
 ###  Mac OS X 
-There is no native port yet for OS X, but Wine or Crossover allow to run the Windows build:
-* Download slowmoVideo for Windows and unzip it
-* Download the ffmpeg Win32 static builds from [Zeranoe](http://ffmpeg.zeranoe.com/builds/) and place ffmpeg.exe in the same directory as `slowmoUI.exe`
-* Install [Winebottler](http://winebottler.kronenberg.org/) or [Crossover](http://www.codeweavers.com/products/crossover-mac/)
-* Open slowmoVideo with Wine from Winebottler or with Crossover
-Don’t forget to use control (Ctrl) instead of command (Cmd) for Undo and other operations.
-
+To build a native OSX version, take a look at README.osx.md for more detailed instruction
 
 ###  Requirements 
 In a nutshell:
