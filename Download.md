@@ -3,7 +3,7 @@
 **On Linux,** if slowmoVideo crashes in a file dialog with an error message like `QSpiAccessible::accessibleEvent not handled`, removing `qt-at-spi` should fix the problem.
 
 ###  Mac OS X 
-To build a native OSX version, take a look at README.osx.md for more detailed instruction
+To build a native OSX version, take a look at [README.osx](https://github.com/slowmoVideo/slowmoVideo/blob/master/README.osx.md) for more detailed instruction
 
 ###  Requirements 
 In a nutshell:
