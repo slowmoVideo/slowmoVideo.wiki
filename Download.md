@@ -7,21 +7,18 @@ To build a native OSX version, take a look at [README.osx](https://github.com/sl
 
 ###  Requirements 
 In a nutshell:
-* Linux or Windows
+* Linux or Windows or OS X
 * Any GPU for better results
 
 slowmoVideo runs on Linux and on Windows. It comes with two algorithms for calculating the Optical Flow, a CPU based one from OpenCV and a GPU based one from GPU-KLT+FLOW.
 
-The GPU flow program (optional) is called `flowBuilder` and usually produces evidently better results. Is not yet available for Windows.
-
-slowmoVideo is not yet available on OS X since the author does not have a Mac. It should compile easily however.
-
+The GPU flow program (optional) is called `flowBuilder` and usually produces evidently better results. Is not yet available for Windows nor recent Linux.
 
 ##  Compiling 
 *The following instructions are only important for you if you want to develop slowmoVideo or if there is no package for your distribution.*
 
 First you may have to resolve some dependencies. CMake will most likely inform you about missing packages as well, just in case some are missing here.
-* slowmoVideo requires ffmpeg or libav, the Qt4 libraries, and OpenCV.
+* slowmoVideo requires ffmpeg or libav, the Qt4 or Qt5 libraries, and OpenCV 2.x.
 * Additionally for compiling you need cmake, g++, and git.
 
 
