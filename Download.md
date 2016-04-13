@@ -29,12 +29,13 @@ Some distribution specific installation instructions:
 
 
 ####  Debian/Ubuntu
+for _sufficiently recent_ Debian or Ubuntu flavors (Debian/Jessie, Ubuntu 15.04 or newer), you may
+install the build dependencies with
 
-    apt-get install build-essential cmake git ffmpeg libavformat-dev libavcodec-dev libswscale-dev libqt4-dev freeglut3-dev libglew1.5-dev libsdl1.2-dev libjpeg-dev libopencv-video-dev libopencv-highgui-dev opencv-dev
-
+    apt-get install git build-essential cmake libavformat-dev libopencv-dev \
+                    qtbase5-dev qtscript5-dev freeglut3-dev libglew1.6-dev
 
 For Ubuntu 14.04 follow these build instructions:
-
 
     sudo apt-get install build-essential cmake git libavformat-dev libavcodec-dev libswscale-dev libqt4-dev freeglut3-dev libglew1.5-dev libsdl1.2-dev libjpeg-dev libopencv-video-dev libopencv-highgui-dev libopencv-dev libqt5webkit5-dev qttools5-dev qtdeclarative5-dev qtdeclarative5-dev-tools qtquick1-5-dev qtscript5-dev
     sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next
@@ -48,9 +49,6 @@ For Ubuntu 14.04 follow these build instructions:
     make
     sudo make install
 
-For Ubuntu 15.10 do the same as above (for Ubuntu 14) but first install the additional QT5:
-
-`apt-get install qtscript5-dev qt5-default`
 
 ####  Fedora 
 For ffmpeg you may need to add the rpmfusion repository first, as explained [here](http://rpmfusion.org/Configuration/).
@@ -83,3 +81,12 @@ If you want to install slowmoVideo to a different directory (e.g. your home dire
     cmake ../src -DCMAKE_INSTALL_PREFIX=*/home/archibald/slowmoVideo*
 
 If all of this worked, you should be able to run `slowmoUI`.
+
+##### Debian package
+Some Debian/Ubuntu/Mint users might be interested in building a DEB package for slowmoVideo, instead of just directly compiling the sources; software installed this way is known to the package manager, which will care not to break library dependencies on regular system updates, or at least prompt you explicitly to remove such a package when it gets into the way of an more important update.
+
+We provide a Debian package definition on a separate git branch named `debian`
+
+    git checkout debian
+    dpkg-checkbuilddeps
+    dpkg-buildpackage
