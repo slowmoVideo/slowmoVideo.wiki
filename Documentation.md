@@ -59,3 +59,13 @@ Since rendering is a time-consuming process, you might want to render with the s
 
 ### Flow editing 
 Some rendering artifacts can be removed by editing the optical flow. See [this YouTube video](http://www.youtube.com/embed/aLtIvEiDD2k) for a short introduction.
+
+
+### Command Line Examples
+
+    # To make a video 5x slower:
+    > /usr/local/bin/slowmoRenderer -target video /root/timelapse/test.mp4 auto -input video /root/timelapse/timelapse.mp4 -slowfactor .2 -start :start -end :end -interpolation twoway2 -size orig
+
+    # To interpolate additional frames in a sequence of images:
+    # Note: The formattingPattern (???) for input source is unclear.
+    > /usr/local/bin/slowmoRenderer -target images /root/timelapse/interpolated/%1.jpg -input images ??? /root/timelapse/source_images/ -slowfactor .2 -start :start -end :end -interpolation twoway2 -size orig
