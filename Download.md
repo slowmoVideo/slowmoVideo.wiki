@@ -33,11 +33,11 @@ for _sufficiently recent_ Debian or Ubuntu flavors (Debian/Jessie, Ubuntu 15.04 
 install the build dependencies with
 
     apt-get install git build-essential cmake libavformat-dev libopencv-dev \
-                    qtbase5-dev qtscript5-dev freeglut3-dev libglew1.6-dev
+                    qtbase5-dev qtscript5-dev freeglut3-dev libglew-dev
 
 For Ubuntu 14.04 follow these build instructions:
 
-    sudo apt-get install build-essential cmake git libavformat-dev libavcodec-dev libswscale-dev libqt4-dev freeglut3-dev libglew1.5-dev libsdl1.2-dev libjpeg-dev libopencv-video-dev libopencv-highgui-dev libopencv-dev libqt5webkit5-dev qttools5-dev qtdeclarative5-dev qtdeclarative5-dev-tools qtquick1-5-dev qtscript5-dev
+    sudo apt-get install build-essential cmake git libavformat-dev libavcodec-dev libswscale-dev libqt4-dev freeglut3-dev libglew-dev libsdl1.2-dev libjpeg-dev libopencv-video-dev libopencv-highgui-dev libopencv-dev libqt5webkit5-dev qttools5-dev qtdeclarative5-dev qtdeclarative5-dev-tools qtquick1-5-dev qtscript5-dev
     sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next
     sudo apt-get update
     sudo apt-get install ffmpeg
