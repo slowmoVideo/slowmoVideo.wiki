@@ -11,6 +11,10 @@ If building does not work, here are two points to check:
 *    You may want to try a lower lambda value (5 or 10) in the rendering dialog.
 *    Alternatively you can manually fix the optical flow with slowmoFlowEdit, a short tutorial is here. This is often a good solution if you are sure that you want to use a clip of your video and need to remove some errors.
 
+##### Black stripped frames output 
+
+*    Change to "_Farnback_" for _CPU, OpenCV_ in the Preferences settings. Close slowmoVideo. Delete project caches from project folders and temporary files.
+
 ## slowmoUI
 #### I get flow builder errors.
 
