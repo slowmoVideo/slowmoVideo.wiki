@@ -18,7 +18,7 @@ Technologies
 
 These parts are used by slowmoVideo:
 
-*    Qt4 as C++ programming framework
+*    Qt4/Qt5 as C++ programming framework
 *    GPU-KLT+FLOW and OpenCV for calculating the optical flow
 *    ffmpeg for reading and writing video files
 
