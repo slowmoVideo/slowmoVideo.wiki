@@ -89,4 +89,4 @@ We provide a Debian package definition on a separate git branch named `debian`
 
     git checkout debian
     dpkg-checkbuilddeps
-    dpkg-buildpackage
+    dpkg-buildpackage -b -r fakeroot
