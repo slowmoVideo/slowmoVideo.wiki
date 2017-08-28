@@ -13,7 +13,7 @@ New projects should be created in an *empty* directory. You can either select a 
 
 The canvas now is your playground. It has two axis:
 * The vertical **source axis** where the frame number is displayed at the current cursor position. Imagine a reel of film rolled out along this axis. This is how it works. The first frame is at the bottom, the last frame is at the fat line that becomes visible when zooming out with Ctrl+Mousewheel.
-* The horizontal **output axis** will be the rendered video. Now if you draw a curve, what slowmoVideo does is that for each output frame it draws a vertical line and looks where it crosses your curve. From this point it goes left until it hits the source axis and takes the frame at this position.
+* The horizontal **output axis** will be the rendered video. Now if you draw a curve, what slowmoVideo does is that for each output frame it draws a vertical line and looks where it crosses your curve. From this point it goes left until it hits the source axis and takes the frame at this position.  Drawing is done by creating nodes (double click on canvas).  Nodes will be connected by a line.
 
 With this information you see that, in the picture on the right, the first line plays the video at its original speed since the time passed on the output axis is the same as the time passed on the source axis. The second line stops the video, the third line plays it at low speed (maybe 7&nbsp;%). The last line plays the video in reverse direction.
 
