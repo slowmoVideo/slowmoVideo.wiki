@@ -90,3 +90,13 @@ We provide a Debian package definition on a separate git branch named `debian`
     git checkout debian
     dpkg-checkbuilddeps
     dpkg-buildpackage -b -r fakeroot
+
+
+# Gentoo
+
+On Gentoo, an ebuild is available:
+
+```
+layman --add and3k-sunrise
+emerge slowmovideo
+```
