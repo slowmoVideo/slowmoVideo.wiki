@@ -5,9 +5,14 @@
 
 * Check if newer/faster optical flow implementations are available
   * Which properly support GPUs and which is maintained
+  * For example, [NVIDIA Optical Flow][nv]
+* Improve handling flow builders, e.g. register different flow builders in the UI
+  * It still makes sense to keep the flow builders separate from the main application as they can have arbitrary dependencies. Executable, library, …?
 * Provide different caching mechanisms (use a caching layer for abstraction) like in-memory, storage, compressed, …
 * Make sV compile on Linux, OS X, and Windows
 * Upgrade to OpenCV 4
+
+[nv]: https://developer.nvidia.com/opticalflow-sdk
 
 
 ## Re-usability
