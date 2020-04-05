@@ -1,3 +1,14 @@
+# Status
+
+As of April 2020:
+
+* Basically, slowmoVideo still compiles and runs!
+  * Rendering is unstable
+* No active development, valgit and granjow actively coded years ago
+* No recent downloads and outdated docs
+* Hard to compile for non-Linux systems
+* UI seems hard to understand
+
 # Topics
 
 
@@ -10,9 +21,21 @@
   * It still makes sense to keep the flow builders separate from the main application as they can have arbitrary dependencies. Executable, library, …?
 * Provide different caching mechanisms (use a caching layer for abstraction) like in-memory, storage, compressed, …
 * Make sV compile on Linux, OS X, and Windows
+* Improve building
+  * Split V3D part to separate project
+  * Move CMakeLists to project roots
+  * Provide libraries required for building flow (easiest way is probably a submodule)
+* Upgrade to C++11 etc.
 * Upgrade to OpenCV 4
 
 [nv]: https://developer.nvidia.com/opticalflow-sdk
+
+
+## Docs
+
+* Make web site repository public
+* CI/CD for web site
+* Update documentation
 
 
 ## Re-usability
@@ -31,6 +54,8 @@
 
 * Snap nodes to an exact frame to avoid recomputation (requires knowledge about output fps)
 * Set curve steepness (e.g. to exactly 50 %)
+* Play a preview with a dot moving on the curve to get a better understanding of what will happen
+* Show help overlay by default
 
 
 ## CI
