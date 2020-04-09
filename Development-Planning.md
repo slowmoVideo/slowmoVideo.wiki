@@ -31,12 +31,13 @@ As of April 2020:
 [nv]: https://developer.nvidia.com/opticalflow-sdk
 
 
-## Projects
+## Projects + Rendering
 
 * Improve file structure. Options:
   * For a project foo, always create an empty directory `foo` containing `project.sVproj`
 * Extract frames in the background when opening a new project
 * Render in background
+* Multi-threaded rendering
 
 
 ## Docs
@@ -63,6 +64,7 @@ As of April 2020:
 * Snap nodes to an exact frame to avoid recomputation (requires knowledge about output fps)
 * Set curve steepness (e.g. to exactly 50 %)
 * Play a preview with a dot moving on the curve to get a better understanding of what will happen
+  * And/or with raw input frames
 * Show help overlay by default
 * Improve zooming
   * Zoom to curve
