@@ -31,6 +31,14 @@ As of April 2020:
 [nv]: https://developer.nvidia.com/opticalflow-sdk
 
 
+## Projects
+
+* Improve file structure. Options:
+  * For a project foo, always create an empty directory `foo` containing `project.sVproj`
+* Extract frames in the background when opening a new project
+* Render in background
+
+
 ## Docs
 
 * Make web site repository public
@@ -56,6 +64,9 @@ As of April 2020:
 * Set curve steepness (e.g. to exactly 50 %)
 * Play a preview with a dot moving on the curve to get a better understanding of what will happen
 * Show help overlay by default
+* Improve zooming
+  * Zoom to curve
+  * Zoom to selected rectangle
 
 
 ## CI
