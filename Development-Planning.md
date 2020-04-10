@@ -51,6 +51,8 @@ As of April 2020:
 
 * Provide library usable by other projects like Kdenlive (video editing) through MLT
 * Start renderer as a service which recieves frames and returns interpolated frames
+* Support (or use) `[.flo](http://vision.middlebury.edu/flow/code/flow-code/)` for saving optical flow files
+  * This would allow users to use tools like [floviz](https://github.com/georgegach/flowiz)
 
 
 ## CLI
